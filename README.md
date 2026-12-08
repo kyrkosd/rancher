@@ -8,7 +8,7 @@ Rancher is an open source container management platform built for organizations 
   <img src="available-in-marketplace_white_bg.webp" alt="SUSE Rancher for EKS available in AWS marketplace" width="15%" />
 </a>
 
-## Stable Release
+## Stable Release  
 
 <!-- stable v2.16.0 DO NOT REMOVE THIS LINE -->
 * v2.16.0 - `rancher/rancher:v2.16.0` / `rancher/rancher:stable` - Read the full release [notes](https://github.com/rancher/rancher/releases/tag/v2.16.0).
